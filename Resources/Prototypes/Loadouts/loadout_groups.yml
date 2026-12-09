@@ -1573,6 +1573,8 @@
   - HeadofSecurityHead
   - HeadofSecurityBeret
   - HeadofSecurityCavalier # DeltaV
+  # Begin Euphoria changes
+  - EuphoriaHeadOfSecurityPeakedCap
 
 - type: loadoutGroup
   id: HeadofSecurityJumpsuit

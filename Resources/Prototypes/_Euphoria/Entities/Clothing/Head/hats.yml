@@ -1,0 +1,19 @@
+- type: entity
+  parent: ClothingHeadBase
+  id: EuphoriaClothingHeadHatHoSPeakedCap
+  name: head of security peaked cap
+  description: A Peaked cap worn by the Head of Security. It has a Gold Security badge on the front and a shiny black visor.
+  components:
+  - type: Sprite
+    sprite: _Euphoria/Clothing/Head/Hats/hospeakedcap.rsi
+  - type: Clothing
+    sprite: _Euphoria/Clothing/Head/Hats/hospeakedcap.rsi
+    clothingVisuals:
+      head:
+      - state: equipped-HELMET
+        offset: "0, 0.08"
+  - type: Tag
+    tags:
+    - ClothMade
+    - Recyclable
+    - WhitelistChameleon
